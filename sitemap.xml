@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://fasthomesaletx.com/san-antonio-tx/</loc>
+    <lastmod>2026-12-16T14:19:38.198Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://fasthomesaletx.com/houston-tx/</loc>
     <lastmod>2026-12-16T14:19:29.707Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -258,11 +263,6 @@
   <url>
     <loc>https://fasthomesaletx.com/</loc>
     <lastmod>2026-12-16T14:12:59.997Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://fasthomesaletx.com/san-antonio-tx/</loc>
-    <lastmod>2026-12-14T14:23:26.811Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
