@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fasthomesaletx.com/</loc>
-    <lastmod>2026-12-18T14:04:55.470Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://fasthomesaletx.com/blog/how-cash-buyers-handle-inherited-homes-20261113/</loc>
     <lastmod>2026-12-18T14:04:52.413Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -78,6 +73,11 @@
   <url>
     <loc>https://fasthomesaletx.com/blog/</loc>
     <lastmod>2026-12-18T14:03:13.575Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://fasthomesaletx.com/</loc>
+    <lastmod>2026-12-18T14:03:06.699Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
