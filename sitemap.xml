@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://fasthomesaletx.com/houston-tx/</loc>
+    <lastmod>2026-12-25T14:09:13.774Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://fasthomesaletx.com/blog/what-to-do-if-a-cash-offer-feels-too-low-20261123/</loc>
     <lastmod>2026-12-25T14:09:07.360Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -278,11 +283,6 @@
   <url>
     <loc>https://fasthomesaletx.com/san-antonio-tx/</loc>
     <lastmod>2026-12-23T14:11:51.069Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://fasthomesaletx.com/houston-tx/</loc>
-    <lastmod>2026-12-23T14:11:41.663Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
